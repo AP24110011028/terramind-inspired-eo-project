@@ -1,0 +1,47 @@
+# Python / notebook cache
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# Local logs and temporary files
+logs/
+tmp/
+*.log
+.DS_Store
+
+# Large datasets and archives
+sen1floods11_v1.1/
+notebooks/sen1floods11_v1.1/
+datasets/floods/
+datasets/landcover/eurosat/eurosat/
+datasets/landcover/eurosat/splits/
+*.tar
+*.tar.gz
+*.zip
+
+# Model checkpoints and bulky experiment outputs
+*.ckpt
+*.pt
+*.pth
+output/*
+notebooks/output/
+notebooks/output/**
+lightning_logs/
+**/lightning_logs/
+events.out.tfevents.*
+
+# Keep selected lightweight, report/demo-ready outputs
+!output/
+!output/demo_dashboard_assets/
+!output/demo_dashboard_assets/**
+!output/main_geotiff_jpg_previews/
+!output/main_geotiff_jpg_previews/**
+!output/presentation_infographics/
+!output/presentation_infographics/**
+
+# Local upload/demo scratch folders
+upload_samples/
+upload_samples_preview_png/

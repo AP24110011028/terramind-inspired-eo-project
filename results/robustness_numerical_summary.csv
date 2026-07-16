@@ -1,0 +1,6 @@
+condition,samples_tested,avg_s1_reliability,avg_s2_reliability,avg_ndvi_reliability,avg_flood_reliability,avg_landcover_reliability,avg_final_eo_reliability,most_trusted_component,trust_shift_interpretation
+Normal S1 + S2 available,50,0.8985,0.8719,0.8751,0.8253,N/A,0.8627,NDVI vegetation,"Reference case: both modalities available, so fusion keeps a high reliability score and uses balanced multimodal evidence."
+Sentinel-2 cloudy/degraded,50,0.8985,0.6575,0.9010,0.7736,N/A,0.7949,NDVI vegetation,Optical reliability drops under cloud/brightness degradation; fusion reduces S2 influence and keeps stronger radar/NDVI/flood evidence higher.
+Sentinel-1 noisy/degraded,50,0.8296,0.8719,0.8751,0.8131,N/A,0.8412,NDVI vegetation,"Radar reliability drops under noise; fusion shifts relative trust toward optical/NDVI evidence, though some tiles still rank NDVI highest."
+Sentinel-2 missing,50,0.8985,0.0000,N/A,N/A,N/A,0.2246,Sentinel-1 radar,S2 and NDVI evidence are removed; final reliability drops sharply and trust shifts to Sentinel-1 radar.
+Sentinel-1 missing,50,0.0000,0.8719,0.8751,N/A,N/A,0.3492,NDVI vegetation,Radar evidence is removed; final reliability drops and trust shifts toward Sentinel-2/NDVI evidence.
